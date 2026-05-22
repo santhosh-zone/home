@@ -1,0 +1,98 @@
+<html>
+<head>
+<title>Application form</title>
+</head>
+<body>
+<p style="text-align:center;font-size:50px;font-family:Lucida Calligraphy;color:Blue;">
+<marquee behavior="scroll" scrollamount=50><b>Application Form</b></marquee>
+</p>
+<form>
+<style>
+body {
+  background-image: url('Nature.png');
+  width:100%;
+  height:100%;
+
+}
+label{
+font-family:Lucida Calligraphy;
+font-size:20px;
+}
+.common{
+font-family:bookman old style;
+font-size:18px;
+margin-left:80px;
+}
+#pswd{
+margin-left:43px;
+font-family:bookman old style;
+font-size:18px;
+}
+#da_te{
+margin-left:94px;
+font-family:bookman old style;
+font-size:18px;
+}
+#gen{
+margin-left:70px;
+font-family:bookman old style;
+font-size:18px;
+}
+#lan{
+margin-left:43px;
+font-family:bookman old style;
+font-size:18px;
+}
+#dept{
+margin-left:20px;
+font-family:bookman old style;
+font-size:18px;
+}
+#com{
+margin-left:37px;
+font-family:bookman old style;
+font-size:18px;
+}
+#up{
+margin-left:28px;
+font-family:bookman old style;
+font-size:18px;
+}
+.btn{
+font-family:bookman old style;
+width:80px;
+height:40px;
+color:green;
+}
+.btn:hover{
+background-color:red;
+color:yellow;
+}
+</style>
+<label id="n" for="name">Name : </label><input type="text" id="name" class="common" placeholder="Enter a Name" ><br><br>
+<label>Password : </label><input type="password" id="pswd" placeholder="Enter a password"><br><br>
+<label>DOB : </label><input type="date" id="da_te"><br><br>
+<label>Gender : <label><input type="radio" id="gen" name="Gender" value="Male">Male<input type="radio" name="Gender" value="Female">Female<br><br>
+<label>Email : </label><input type ="email" class="common" placeholder="abc@gmail.com"><br><br>
+<label>Language : </label><input type ="checkbox" id="lan" checked name="Language" value="C">C
+		       <input type ="checkbox" name="Language" value="C++">C++
+		       <input type ="checkbox"  name="Language" value="Java">JAVA<br><br>
+<label>Department :</label><select name="dept" id="dept">
+	<option name="dept" class="common" value="CS">B.sc(CS)</option>
+	<option name="dept" class="common" value="BCA">BCA</option>
+	<option name="dept" class="common" value="IT">IT</option></select><br><br>
+<label>Comments : </label><textarea id="com"></textarea><br><br>
+<label>Upload File :</label><input type ="file" id="up"><br><br>
+<input type ="submit" class="btn" value="SUBMIT">
+<input type ="reset" class="btn" value="RESET">
+<button onclick="window.print()" class="btn">PRINT</button>
+</form>
+</body>
+</html>
+
+
+<!-- readonly
+id=value
+for in label
+checked in checkbox
+-->
